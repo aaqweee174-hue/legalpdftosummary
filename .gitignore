@@ -1,6 +1,4 @@
+nltk_data/
+*.pdf
 venv/
 __pycache__/
-*.pyc
-*.pyo
-.DS_Store
-*.pdf
